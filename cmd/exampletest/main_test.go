@@ -86,6 +86,10 @@ func TestSavedReportsMatchSchema(t *testing.T) {
 		for _, mode := range []string{"offline", "jev"} {
 			t.Run(name+"/"+mode, func(t *testing.T) {
 				data, err := os.ReadFile(filepath.Join("../../examples", name, "results", mode, "report.json"))
+				// Live runs are advisory and may not produce a report.
+				if mode == "jev" && os.IsNotExist(err) {
+					t.Skip("no saved live report")
+				}
 				if err != nil {
 					t.Fatal(err)
 				}
