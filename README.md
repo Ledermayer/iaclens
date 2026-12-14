@@ -14,7 +14,7 @@ and DevOps governance are outside scope.
 
 ## Build and run
 
-Requires Go 1.27 or later and Git. From this repository:
+Requires Go 1.27.5 or later and Git. From this repository:
 
 ```sh
 go build -o work/iaclens ./cmd/iaclens
