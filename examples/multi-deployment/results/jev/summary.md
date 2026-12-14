@@ -1,5 +1,5 @@
-### multi-deployment — jev: passed
+### multi-deployment — jev: failed
 
-Repository kind: `deployment`. Components: `map[deployment:2 module:0 unknown:0]`. Owned examples: 0. Actual Jev calls: 2.
+CLI did not produce a report; classification and completed Jev calls are unavailable. See the workflow log for the API error.
 
-Reports: `examples/multi-deployment/results/jev/` in the workflow artifact.
+Validation: exit status 1

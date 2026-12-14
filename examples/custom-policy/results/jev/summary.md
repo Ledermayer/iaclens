@@ -1,5 +1,5 @@
-### custom-policy — jev: passed
+### custom-policy — jev: failed
 
-Repository kind: `module`. Components: `map[deployment:0 module:1 unknown:0]`. Owned examples: 0. Actual Jev calls: 1.
+CLI did not produce a report; classification and completed Jev calls are unavailable. See the workflow log for the API error.
 
-Reports: `examples/custom-policy/results/jev/` in the workflow artifact.
+Validation: exit status 1

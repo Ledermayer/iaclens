@@ -1,5 +1,5 @@
-### mixed-repository — jev: passed
+### mixed-repository — jev: failed
 
-Repository kind: `mixed`. Components: `map[deployment:1 module:1 unknown:0]`. Owned examples: 1. Actual Jev calls: 3.
+CLI did not produce a report; classification and completed Jev calls are unavailable. See the workflow log for the API error.
 
-Reports: `examples/mixed-repository/results/jev/` in the workflow artifact.
+Validation: exit status 1

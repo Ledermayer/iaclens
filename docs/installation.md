@@ -8,7 +8,7 @@ public, so downloads do not require a GitHub account.
 
 Git must be installed and available on `PATH` for analysis, even with a prebuilt
 binary. Go is not needed to run a downloaded binary. Source builds require
-Go 1.27.1 or later. Terraform, cloud credentials and model credentials are not
+Go 1.27.5 or later. Terraform, cloud credentials and model credentials are not
 needed for offline analysis. Live Jev mode is optional and requires an account
 and key with the selected provider.
 

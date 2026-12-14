@@ -1,5 +1,5 @@
-### module-library — jev: passed
+### module-library — jev: failed
 
-Repository kind: `module`. Components: `map[deployment:0 module:2 unknown:0]`. Owned examples: 1. Actual Jev calls: 5.
+CLI did not produce a report; classification and completed Jev calls are unavailable. See the workflow log for the API error.
 
-Reports: `examples/module-library/results/jev/` in the workflow artifact.
+Validation: exit status 1
