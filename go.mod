@@ -1,6 +1,6 @@
 module github.com/Ledermayer/iaclens
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/hashicorp/hcl/v2 v2.25.0
