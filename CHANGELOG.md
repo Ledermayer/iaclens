@@ -3,6 +3,12 @@
 Release tags and assets are immutable. This file summarizes user-facing behavior;
 the release page identifies each exact commit. Dates below are publication dates.
 
+## 0.2.0
+
+- Build with Go 1.27.5, including Go standard-library security fixes (#18).
+- Keep offline reports required and validate live Jev reports when present; missing advisory live reports no longer fail fixture validation (#19).
+- Refresh Go analysis dependencies (`x/mod`, `x/tools`, `x/sync`, and `go-cty`) and the CI actions for Go setup and artifact uploads (#17, #20).
+
 ## 0.1.0 - 2026-09-30
 
 First non-prerelease release. This remains pre-1.0 software, not a promise of a
