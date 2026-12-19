@@ -1,13 +1,13 @@
 {
-  "duration_ms": 7,
+  "duration_ms": 5,
   "error": "",
   "example": "reusable-module",
   "mode": "offline",
   "report_root_normalization": "Temporary fixture worktree mapped to source",
   "run_attempt": "1",
-  "run_id": "49345511998",
-  "source_revision": "c18c32fd4abf89bf7f490441069c5cc45171350d",
-  "started_at": "2026-12-14T17:18:23Z",
+  "run_id": "50262629300",
+  "source_revision": "cb55897658315d0c572179a74e2878a3265be3f9",
+  "started_at": "2026-12-18T09:07:39Z",
   "status": "passed",
-  "workflow_sha": "1d109bf50ecf8df8a64a15e3daf469fd3555db19"
+  "workflow_sha": "299af7c844d47f5dc05062622a162403f999dcfb"
 }
