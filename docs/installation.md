@@ -1,8 +1,8 @@
 # Install IaCLens
 
 Download binaries from [GitHub Releases](https://github.com/Ledermayer/iaclens/releases).
-The commands below install the published `v0.1.0` release. The repository is
-public, so downloads do not require a GitHub account.
+The commands below target `v0.2.0`. The repository is public, so downloads
+do not require a GitHub account.
 
 ## Requirements And Packages
 
@@ -35,7 +35,7 @@ operating system using the table above (`uname -m` and `uname -s` help identify
 them). This example installs the macOS Apple Silicon package:
 
 ```sh
-VERSION=0.1.0
+VERSION=0.2.0
 TARGET_OS=darwin
 TARGET_ARCH=arm64
 ARCHIVE="iaclens_${VERSION}_${TARGET_OS}_${TARGET_ARCH}.tar.gz"
@@ -87,7 +87,7 @@ Windows machine. Git for Windows must be installed separately and on `PATH`.
 
 ```powershell
 $ErrorActionPreference = 'Stop'
-$Version = '0.1.0'
+$Version = '0.2.0'
 $Architecture = 'amd64'
 $Archive = "iaclens_${Version}_windows_${Architecture}.zip"
 $BaseUrl = "https://github.com/Ledermayer/iaclens/releases/download/v$Version"
